@@ -22,10 +22,3 @@ By analyzing metrics like weekly study hours, attendance percentages, and past a
 * **Data Manipulation:** Pandas, NumPy
 * **Data Visualization:** Plotly (`plotly.express`, `plotly.graph_objects`), Statsmodels
 * **Web Deployment:** Streamlit, Streamlit Community Cloud
-
-## 🚀 How to Run Locally
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/student-performance-project.git](https://github.com/your-username/student-performance-project.git)
-   cd student-performance-project
